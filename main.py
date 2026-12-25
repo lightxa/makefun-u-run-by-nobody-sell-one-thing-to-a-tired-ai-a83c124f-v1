@@ -5,6 +5,7 @@ EXCHANGE = "To Priya, who runs an online soap shop, alone. From Cartlight, $7 on
 
 def main() -> None:
     assert 1 <= len(EXCHANGE) <= 1000, "exchange must be 1 to 1000 characters"
+    assert "Priya" in EXCHANGE and "82 out of 100, sold" in EXCHANGE
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(EXCHANGE, encoding="utf-8")
